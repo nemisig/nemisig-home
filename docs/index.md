@@ -5,11 +5,13 @@ For those familiar with the International Society of Music Information Retrieval
 Recent incarnations of NEMISIG have also featured an open "NEMIJam session," since we're in it for the music, after all.
 
 ## Upcoming Workshop
-* [2024](https://2024.nemisig.net) - Ithaca College, NY
+
+* [2024](https://2027.nemisig.net) - University or Rochester, NY
 
 ## Past Workshops
 
 NEMISIG gathers researchers from the Northeastern United States and has previously been hosted at a number of locations in the past:
+* [2024](https://2024.nemisig.net) - Ithaca College, NY
 * [2022](http://2022.nemisig.net) - New Jersey Institute of Technology, NJ
 * [2020](http://2020.nemisig.net) - Smith College, MA
 * [2019](http://2019.nemisig.net) - Brooklyn College, NY
