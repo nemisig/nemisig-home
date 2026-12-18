@@ -6,7 +6,7 @@ Recent incarnations of NEMISIG have also featured an open "NEMIJam session," sin
 
 ## Upcoming Workshop
 
-* [2027](https://2027.nemisig.net) - University or Rochester, NY
+* [2027](https://2027.nemisig.net) - University of Rochester, NY
 
 ## Past Workshops
 
